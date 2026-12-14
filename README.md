@@ -65,7 +65,7 @@ Pending — see [docs/screenshots/README.md](docs/screenshots/README.md).
 
 ## Run locally
 
-Requires Docker, [uv](https://docs.astral.sh/uv/), Node.js 20+, and `pnpm`.
+Requires Docker, [uv](https://docs.astral.sh/uv/), Node.js 22+, and `pnpm`.
 
 ```bash
 cp .env.example .env
