@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     "Custom EVM chain indexer and fund-flow investigation tool: reorg-safe ingestion, real-time sanctions screening, address graphs and Sankey flows.",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
       lang="en"

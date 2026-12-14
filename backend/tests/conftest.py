@@ -1,15 +1,21 @@
 from __future__ import annotations
 
+import os
 from collections.abc import AsyncIterator
 
 import pytest_asyncio
 from sqlalchemy import text
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
 
+from argus.config import get_settings
 from argus.db.models import Base
 
-TEST_DATABASE_URL = "postgresql+asyncpg://argus:argus@localhost:55432/argus_test"
-ADMIN_DATABASE_URL = "postgresql+asyncpg://argus:argus@localhost:55432/postgres"
+# Derived from DATABASE_URL (which already differs between CI's Postgres service
+# container on 5432 and a local dev instance that may be on a different port to
+# avoid clashing with other local services) rather than a hardcoded URL/port.
+_BASE_URL = os.environ.get("TEST_DATABASE_URL") or get_settings().database_url.rsplit("/", 1)[0]
+TEST_DATABASE_URL = f"{_BASE_URL}/argus_test"
+ADMIN_DATABASE_URL = f"{_BASE_URL}/postgres"
 
 
 async def _ensure_test_db_exists() -> None:

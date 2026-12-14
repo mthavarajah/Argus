@@ -1,5 +1,8 @@
 # --- agent instructions (not for public repo) ---
 AGENTS.md
+.claude/
+web/.claude/
+backend/.claude/
 
 # --- secrets ---
 .env
