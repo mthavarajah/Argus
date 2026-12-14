@@ -1,0 +1,42 @@
+app = "argus"
+primary_region = "iad"
+
+[build]
+
+[processes]
+api = "argus api --host 0.0.0.0 --port 8080"
+indexer = "argus index"
+
+[[services]]
+processes = ["api"]
+internal_port = 8080
+protocol = "tcp"
+auto_stop_machines = false
+auto_start_machines = true
+min_machines_running = 1
+
+[[services.ports]]
+handlers = ["http"]
+port = 80
+force_https = true
+
+[[services.ports]]
+handlers = ["tls", "http"]
+port = 443
+
+[[services.http_checks]]
+interval = "15s"
+timeout = "5s"
+grace_period = "10s"
+method = "get"
+path = "/health"
+
+[[vm]]
+processes = ["api"]
+size = "shared-cpu-1x"
+memory = "512mb"
+
+[[vm]]
+processes = ["indexer"]
+size = "shared-cpu-1x"
+memory = "512mb"
