@@ -1,0 +1,40 @@
+/* Argus design tokens — "forensic instrument panel". Dark, calm, precise.
+   See AGENTS.md §8.2. Dark theme only for v1; light theme is a stretch goal. */
+
+:root {
+  /* surfaces */
+  --bg: #0b0d10;
+  --surface-1: #111418;
+  --surface-2: #171b21;
+  --border: #242a33;
+  --border-strong: #323a46;
+
+  /* text */
+  --text: #e6e9ee;
+  --text-muted: #8a94a3;
+  --text-faint: #5b6472;
+
+  /* brand */
+  --accent: #4fd1c5; /* panoptes teal — links, focus, primary actions */
+  --accent-dim: #1e4d4a;
+
+  /* entity categories (graph nodes, sankey nodes, badges) */
+  --cat-exchange: #5b8def;
+  --cat-defi: #4fd1c5;
+  --cat-bridge: #b38cff;
+  --cat-mixer: #f2a65a;
+  --cat-sanctioned: #f0556a;
+  --cat-scam: #e8738f;
+  --cat-unknown: #6b7380;
+
+  /* severity */
+  --sev-critical: #f0556a;
+  --sev-high: #f2a65a;
+  --sev-medium: #e6c35c;
+  --ok: #4cc38a;
+
+  /* type */
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --radius-token: 10px;
+}
