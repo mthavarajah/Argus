@@ -1,0 +1,26 @@
+[
+  {
+    "address": "0xf977814e90da44bfa03b6295a0616a897441acec",
+    "name": "Binance: Cold Wallet 20",
+    "category": "exchange",
+    "source": "https://etherscan.io/address/0xF977814e90dA44bFA03b6295A0616a897441aceC"
+  },
+  {
+    "address": "0x7a250d5630b4cf539739df2c5dacb4c659f2488d",
+    "name": "Uniswap V2: Router 2",
+    "category": "defi",
+    "source": "https://etherscan.io/address/0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D"
+  },
+  {
+    "address": "0x722122df12d4e14e13ac3b6895a86e84145b6967",
+    "name": "Tornado Cash: Proxy",
+    "category": "mixer",
+    "source": "https://etherscan.io/address/0x722122dF12D4e14e13Ac3b6895a86e84145b6967 (historically OFAC-designated Aug 2022; delisted Mar 2025 per https://www.venable.com/insights/publications/2025/04/a-legal-whirlwind-settles-treasury-lifts-sanctions — labeled here as a mixer, not a current sanctions entry)"
+  },
+  {
+    "address": "0x910cbd523d972eb0a6f4cae4618ad62622b39dbf",
+    "name": "Tornado Cash: 10 ETH",
+    "category": "mixer",
+    "source": "https://etherscan.io/address/0x910Cbd523D972eb0a6f4cAe4618aD62622b39DbF (historically OFAC-designated Aug 2022; delisted Mar 2025 — labeled here as a mixer, not a current sanctions entry)"
+  }
+]
